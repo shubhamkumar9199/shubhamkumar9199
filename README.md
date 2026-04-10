@@ -26,7 +26,7 @@ Tools          Git · Maven · GraalVM
 
 #### Open Source
 
-Active contributor to the **Mifos** ecosystem. 50+ merged commits across multiple repos.
+Active contributor to the **Mifos** ecosystem. 200+ merged commits across multiple repos.
 
 [**openMF/web-app**](https://github.com/openMF/web-app) · Angular · Core UI for Apache Fineract
 - Built KYC validation dialog, client signature drawing, about us page, postal code auto-fill via API
