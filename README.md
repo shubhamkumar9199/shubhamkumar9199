@@ -21,7 +21,7 @@ Backend        Node.js · Spring · REST APIs · Razorpay · Firebase
 Frontend       React · Angular · Tailwind CSS · HTML/CSS
 DevOps         Docker · GitHub Actions · CI/CD Pipelines · Pre-commit Hooks
 Databases      MongoDB · SQL
-Tools          Git · Maven · GraalVM
+Tools          Git
 ```
 
 #### Open Source
