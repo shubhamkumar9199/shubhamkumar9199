@@ -12,7 +12,7 @@ My recent work includes request draining during router shutdown, an AI assistant
 - In review: a replaced Gateway listener can reuse its port ([#2009](https://github.com/volcano-sh/kthena/pull/2009)), Gateway status follows listener changes ([#2106](https://github.com/volcano-sh/kthena/pull/2106)), and stale HTTPRoutes are removed when their Gateway is gone ([#2095](https://github.com/volcano-sh/kthena/pull/2095)).
 
 **Mifos · GSoC '26**
-- Connected the Copilot panel to its gateway over SSE, with the approval flow and response rendering (+2,387 lines). [web-app #3819](https://github.com/openMF/web-app/pull/3819) (merged)
+- Connected the Copilot panel to its gateway over SSE, with the approval flow and response rendering. [web-app #3819](https://github.com/openMF/web-app/pull/3819) (merged)
 - Built the Copilot gateway, the LLM agent that turns a typed request into banking operations. [mcp-mifosx #421](https://github.com/openMF/mcp-mifosx/pull/421) (merged)
 - Recorded assistant conversations in Apache Fineract. [mcp-mifosx #652](https://github.com/openMF/mcp-mifosx/pull/652) (merged)
 
