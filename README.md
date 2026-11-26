@@ -1,53 +1,28 @@
-### Hey, I'm Shubham Kumar
+# Hi, I'm Shubham
 
-Software Engineer from India. I love problem solving, building backend systems, and shipping clean code. I set up CI/CD pipelines, containerize apps with Docker, and contribute to open-source fintech infrastructure that serves millions.
+I work on backend systems, Kubernetes inference routing, and the web interfaces around them. I contribute to [Kthena](https://github.com/volcano-sh/kthena), [Mifos](https://github.com/openMF), and [Kuadrant](https://github.com/Kuadrant).
 
-Currently an active contributor to [**Mifos**](https://github.com/openMF), an open-source financial platform used by organizations across 40+ countries.
+My recent work includes request draining during router shutdown, an AI assistant inside Mifos X, and fixes to authentication and API tooling.
 
----
+## Selected contributions
 
-#### What I work on
+- **Kthena · Go / Kubernetes:** Made the router wait for in-flight requests to drain before exiting on SIGTERM. [Merged PR #1937](https://github.com/volcano-sh/kthena/pull/1937)
+- **Mifos Copilot · Angular / TypeScript:** Connected the assistant panel to its gateway over SSE, including approval flow and response rendering. [Merged PR #3819](https://github.com/openMF/web-app/pull/3819)
+- **Mifos Copilot gateway:** Added the gateway that connects the assistant to banking operations, then added conversation recording in Apache Fineract. [Gateway PR #421](https://github.com/openMF/mcp-mifosx/pull/421) · [Conversation recording PR #652](https://github.com/openMF/mcp-mifosx/pull/652)
+- **Kuadrant · TypeScript:** Fixed empty load-balancing configuration being emitted for DNS policies. [Merged PR #558](https://github.com/Kuadrant/kuadrant-console-plugin/pull/558)
 
-- **Backend Systems** · Java, Python, Node.js. Built an [HTTP server from scratch](https://github.com/shubhamkumar9199/HTTPServerFromScratch-py), e-commerce APIs with Razorpay payments, and REST services on Spring.
-- **DevOps & CI/CD** · Docker containerization, GitHub Actions workflows, pre-commit hooks, ESLint/Prettier enforcement in CI, Docker Hub image publishing. Set up the full CI pipeline and Docker workflow for [mifos-x-web-app-react](https://github.com/openMF/mifos-x-web-app-react).
-- **Frontend & Full Stack** · React, Angular, TypeScript, Tailwind CSS. Shipped [QuickStay](https://github.com/shubhamkumar9199/QuickStay) (hotel booking platform) and a [campus issue tracker](https://github.com/shubhamkumar9199/my-issue-tracker) with Firebase.
-- **System Design** · Low-level design, design patterns, clean architecture. I think about how things break before I build them.
+[More merged contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ashubhamkumar9199&type=pullrequests)
 
-#### Tech Stack
+## Projects to explore
 
-```
-Languages      Java · Python · JavaScript · TypeScript · Kotlin
-Backend        Node.js · Spring · REST APIs · Razorpay · Firebase
-Frontend       React · Angular · Tailwind CSS · HTML/CSS
-DevOps         Docker · GitHub Actions · CI/CD Pipelines · Pre-commit Hooks
-Databases      MongoDB · SQL
-Tools          Git
-```
+| Project | What you'll find |
+| --- | --- |
+| [Mifos Copilot](https://github.com/shubhamkumar9199/mifos-copilot-showcase) | A project walkthrough, screenshots, deployment instructions, and links to the upstream implementation. Banking actions require the officer's confirmation. |
+| [Calculator on the Line](https://github.com/shubhamkumar9199/calculator-on-the-line) | An HTTP/1.1 server built on raw TCP sockets, with persistent connections, request framing, chunked bodies, and pipelining. |
+| [BHTP/1](https://github.com/shubhamkumar9199/bhtp) | A course project implementing a binary protocol: a wire specification, Python client and server, tests, and an annotated hexdump. |
 
-#### Open Source
+## Tools I work with
 
-Active contributor to the **Mifos** ecosystem. 200+ merged commits across multiple repos.
+Go, TypeScript, Java, Python · Kubernetes, Docker, GitHub Actions · Angular, React, Spring
 
-[**openMF/web-app**](https://github.com/openMF/web-app) · Angular · Core UI for Apache Fineract
-- Built KYC validation dialog, client signature drawing, about us page, postal code auto-fill via API
-- Fixed OIDC auth race conditions, discovery document loading, and 401 errors in remittance module
-- Enforced single-commit-per-PR policy through pre-push hooks and CI workflow
-- Shipped dark mode fixes, i18n translations, and layout improvements across 30+ PRs
-
-[**openMF/mifos-x-web-app-react**](https://github.com/openMF/mifos-x-web-app-react) · React · Next-gen Mifos X frontend
-- Dockerized the application end-to-end: Dockerfile, Docker Hub workflow, image naming, build fixes
-- Set up GitHub Actions CI with pre-commit Prettier checks and ESLint enforcement (fixed 349+ lint errors)
-- Implemented full i18n support across 3 phases: foundation, hardcoded string replacement, and module wiring
-- Created PR templates, contribution workflow docs, and commit squashing guidelines
-
-
-
-I review code, write code, and ship code.
-
----
-
-<p align="center">
-  <a href="https://linkedin.com/in/shubham-kumar-1346b231b">LinkedIn</a> · 
-  <a href="https://twitter.com/heyyshubham07_">Twitter</a> · 
-  <a href="mailto:shubhamkumar9199@gmail.com">Email</a>
-</p>
+[LinkedIn](https://linkedin.com/in/shubham-kumar-1346b231b) · [Email](mailto:shubhamkumar9199@gmail.com) · [Twitter](https://twitter.com/heyyshubham07_)
