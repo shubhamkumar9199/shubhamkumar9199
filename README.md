@@ -4,8 +4,6 @@ I work on backend systems, Kubernetes inference routing, and the web interfaces 
 
 My recent work includes request draining during router shutdown, an AI assistant inside Mifos X, and fixes to authentication and API tooling.
 
-Across the Mifos ecosystem, I've opened **[288 pull requests](https://github.com/search?q=is%3Apr+author%3Ashubhamkumar9199+org%3AopenMF&type=pullrequests)**, with **[238 merged](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ashubhamkumar9199+org%3AopenMF&type=pullrequests)** as of November 2026.
-
 ## Selected contributions
 
 - **Kthena · Go / Kubernetes:** Made the router wait for in-flight requests to drain before exiting on SIGTERM. [Merged PR #1937](https://github.com/volcano-sh/kthena/pull/1937)
